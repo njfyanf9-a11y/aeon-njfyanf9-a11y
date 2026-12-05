@@ -66,12 +66,12 @@
   },
   "narrative-convergence": {
     "last_dispatch": "2026-12-05T17:23:44Z",
-    "last_status": "dispatched",
-    "last_failed": "2026-12-04T18:00:58Z",
-    "total_runs": 38,
+    "last_status": "failed",
+    "last_failed": "2026-12-05T17:24:24Z",
+    "total_runs": 39,
     "total_successes": 0,
-    "total_failures": 38,
-    "consecutive_failures": 38,
+    "total_failures": 39,
+    "consecutive_failures": 39,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token"
   },
