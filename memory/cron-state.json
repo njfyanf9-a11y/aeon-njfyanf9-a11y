@@ -1,6 +1,6 @@
 {
   "auto-merge": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-06T21:15:18Z",
     "total_runs": 41,
     "total_successes": 0,
@@ -8,7 +8,7 @@
     "consecutive_failures": 41,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token",
-    "last_dispatch": "2026-12-06T21:14:47Z"
+    "last_dispatch": "2026-12-08T01:26:32Z"
   },
   "auto-workflow": {
     "last_status": "failed",
@@ -21,7 +21,7 @@
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token"
   },
   "memory-flush": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-07T02:34:16Z",
     "total_runs": 39,
     "total_successes": 0,
@@ -29,7 +29,7 @@
     "consecutive_failures": 39,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token",
-    "last_dispatch": "2026-12-07T02:33:47Z"
+    "last_dispatch": "2026-12-08T01:26:32Z"
   },
   "fork-fleet": {
     "last_status": "failed",
@@ -43,7 +43,7 @@
     "last_dispatch": "2026-12-07T11:59:32Z"
   },
   "spawn-instance": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-07T12:00:11Z",
     "total_runs": 102,
     "total_successes": 0,
@@ -51,11 +51,11 @@
     "consecutive_failures": 102,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token",
-    "last_dispatch": "2026-12-07T11:59:32Z"
+    "last_dispatch": "2026-12-08T01:26:32Z"
   },
   "fleet-control": {
-    "last_dispatch": "2026-12-07T11:59:32Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-08T01:26:32Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-07T12:00:01Z",
     "total_runs": 64,
     "total_successes": 0,
@@ -65,8 +65,8 @@
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token"
   },
   "narrative-convergence": {
-    "last_dispatch": "2026-12-06T13:09:16Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-08T01:26:32Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-06T13:09:44Z",
     "total_runs": 40,
     "total_successes": 0,
@@ -109,7 +109,7 @@
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token"
   },
   "aeon-doctor": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-01T02:26:43Z",
     "total_runs": 6,
     "total_successes": 0,
@@ -117,6 +117,6 @@
     "consecutive_failures": 6,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token",
-    "last_dispatch": "2026-12-01T02:26:06Z"
+    "last_dispatch": "2026-12-08T01:26:32Z"
   }
 }
