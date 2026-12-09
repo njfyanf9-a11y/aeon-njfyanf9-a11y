@@ -21,7 +21,7 @@
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token"
   },
   "memory-flush": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-08T01:27:13Z",
     "total_runs": 40,
     "total_successes": 0,
@@ -29,7 +29,7 @@
     "consecutive_failures": 40,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token",
-    "last_dispatch": "2026-12-08T01:26:32Z"
+    "last_dispatch": "2026-12-09T07:46:03Z"
   },
   "fork-fleet": {
     "last_status": "failed",
@@ -43,7 +43,7 @@
     "last_dispatch": "2026-12-07T11:59:32Z"
   },
   "spawn-instance": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-08T23:25:08Z",
     "total_runs": 105,
     "total_successes": 0,
@@ -51,7 +51,7 @@
     "consecutive_failures": 105,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token",
-    "last_dispatch": "2026-12-08T23:24:32Z"
+    "last_dispatch": "2026-12-09T07:46:03Z"
   },
   "fleet-control": {
     "last_dispatch": "2026-12-08T23:24:32Z",
