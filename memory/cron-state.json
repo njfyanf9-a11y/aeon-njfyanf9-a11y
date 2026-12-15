@@ -77,12 +77,12 @@
   },
   "heartbeat": {
     "last_dispatch": "2026-12-15T20:26:32Z",
-    "last_status": "dispatched",
-    "last_failed": "2026-12-13T15:59:29Z",
-    "total_runs": 46,
+    "last_status": "failed",
+    "last_failed": "2026-12-15T20:27:03Z",
+    "total_runs": 47,
     "total_successes": 0,
-    "total_failures": 46,
-    "consecutive_failures": 46,
+    "total_failures": 47,
+    "consecutive_failures": 47,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token"
   },
