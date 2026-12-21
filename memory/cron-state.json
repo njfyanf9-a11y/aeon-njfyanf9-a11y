@@ -32,12 +32,12 @@
     "last_dispatch": "2026-12-20T23:53:02Z"
   },
   "fork-fleet": {
-    "last_status": "dispatched",
-    "last_failed": "2026-12-07T12:00:06Z",
-    "total_runs": 9,
+    "last_status": "failed",
+    "last_failed": "2026-12-21T19:28:12Z",
+    "total_runs": 10,
     "total_successes": 0,
-    "total_failures": 9,
-    "consecutive_failures": 9,
+    "total_failures": 10,
+    "consecutive_failures": 10,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token",
     "last_dispatch": "2026-12-21T19:27:45Z"
