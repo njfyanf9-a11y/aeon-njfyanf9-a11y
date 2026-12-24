@@ -43,12 +43,12 @@
     "last_dispatch": "2026-12-21T19:27:45Z"
   },
   "spawn-instance": {
-    "last_status": "dispatched",
-    "last_failed": "2026-12-24T14:10:02Z",
-    "total_runs": 141,
+    "last_status": "failed",
+    "last_failed": "2026-12-24T23:51:53Z",
+    "total_runs": 142,
     "total_successes": 0,
-    "total_failures": 141,
-    "consecutive_failures": 141,
+    "total_failures": 142,
+    "consecutive_failures": 142,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token",
     "last_dispatch": "2026-12-24T23:51:24Z"
