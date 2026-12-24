@@ -55,12 +55,12 @@
   },
   "fleet-control": {
     "last_dispatch": "2026-12-24T00:21:22Z",
-    "last_status": "dispatched",
-    "last_failed": "2026-12-23T14:46:57Z",
-    "total_runs": 90,
+    "last_status": "failed",
+    "last_failed": "2026-12-24T00:21:58Z",
+    "total_runs": 91,
     "total_successes": 0,
-    "total_failures": 90,
-    "consecutive_failures": 90,
+    "total_failures": 91,
+    "consecutive_failures": 91,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token"
   },
