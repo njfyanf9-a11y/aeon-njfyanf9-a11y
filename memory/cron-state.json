@@ -21,7 +21,7 @@
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token"
   },
   "memory-flush": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-27T02:01:57Z",
     "total_runs": 59,
     "total_successes": 0,
@@ -29,7 +29,7 @@
     "consecutive_failures": 59,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token",
-    "last_dispatch": "2026-12-27T02:01:25Z"
+    "last_dispatch": "2026-12-28T03:04:31Z"
   },
   "fork-fleet": {
     "last_status": "failed",
