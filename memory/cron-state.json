@@ -32,7 +32,7 @@
     "last_dispatch": "2026-12-28T03:04:31Z"
   },
   "fork-fleet": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-21T19:28:12Z",
     "total_runs": 10,
     "total_successes": 0,
@@ -40,10 +40,10 @@
     "consecutive_failures": 10,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token",
-    "last_dispatch": "2026-12-21T19:27:45Z"
+    "last_dispatch": "2026-12-28T11:10:47Z"
   },
   "spawn-instance": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-27T23:28:38Z",
     "total_runs": 151,
     "total_successes": 0,
@@ -51,11 +51,11 @@
     "consecutive_failures": 151,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token",
-    "last_dispatch": "2026-12-27T23:28:11Z"
+    "last_dispatch": "2026-12-28T11:10:47Z"
   },
   "fleet-control": {
-    "last_dispatch": "2026-12-27T15:35:31Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-28T11:10:47Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-27T15:36:02Z",
     "total_runs": 97,
     "total_successes": 0,
@@ -76,8 +76,8 @@
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token"
   },
   "heartbeat": {
-    "last_dispatch": "2026-12-27T08:32:29Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-28T11:10:47Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-27T08:32:57Z",
     "total_runs": 59,
     "total_successes": 0,
@@ -87,8 +87,8 @@
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token"
   },
   "aeon-update": {
-    "last_dispatch": "2026-12-21T19:27:45Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-28T11:10:47Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-21T19:28:21Z",
     "total_runs": 9,
     "total_successes": 0,
@@ -98,8 +98,8 @@
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token"
   },
   "shiplog": {
-    "last_dispatch": "2026-12-21T09:43:04Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-28T11:10:47Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-21T09:43:37Z",
     "total_runs": 9,
     "total_successes": 0,
