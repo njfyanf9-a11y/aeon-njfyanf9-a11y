@@ -1,6 +1,6 @@
 {
   "auto-merge": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-29T19:11:47Z",
     "total_runs": 63,
     "total_successes": 0,
@@ -8,7 +8,7 @@
     "consecutive_failures": 63,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token",
-    "last_dispatch": "2026-12-29T19:11:25Z"
+    "last_dispatch": "2026-12-30T14:59:35Z"
   },
   "auto-workflow": {
     "last_status": "failed",
@@ -43,7 +43,7 @@
     "last_dispatch": "2026-12-28T11:10:47Z"
   },
   "spawn-instance": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-30T07:06:29Z",
     "total_runs": 157,
     "total_successes": 0,
@@ -51,11 +51,11 @@
     "consecutive_failures": 157,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token",
-    "last_dispatch": "2026-12-30T07:06:06Z"
+    "last_dispatch": "2026-12-30T14:59:35Z"
   },
   "fleet-control": {
-    "last_dispatch": "2026-12-29T19:11:25Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-30T14:59:35Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-29T19:11:52Z",
     "total_runs": 101,
     "total_successes": 0,
@@ -65,8 +65,8 @@
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token"
   },
   "narrative-convergence": {
-    "last_dispatch": "2026-12-29T19:11:25Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-30T14:59:35Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-29T19:12:06Z",
     "total_runs": 61,
     "total_successes": 0,
@@ -76,8 +76,8 @@
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token"
   },
   "heartbeat": {
-    "last_dispatch": "2026-12-29T11:45:31Z",
-    "last_status": "failed",
+    "last_dispatch": "2026-12-30T14:59:35Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-29T11:45:55Z",
     "total_runs": 61,
     "total_successes": 0,
