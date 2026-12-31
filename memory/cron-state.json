@@ -1,11 +1,11 @@
 {
   "auto-merge": {
-    "last_status": "dispatched",
-    "last_failed": "2026-12-30T14:59:55Z",
-    "total_runs": 64,
+    "last_status": "failed",
+    "last_failed": "2026-12-31T16:41:18Z",
+    "total_runs": 65,
     "total_successes": 0,
-    "total_failures": 64,
-    "consecutive_failures": 64,
+    "total_failures": 65,
+    "consecutive_failures": 65,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token",
     "last_dispatch": "2026-12-31T16:40:53Z"
