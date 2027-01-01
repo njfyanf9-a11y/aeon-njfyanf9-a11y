@@ -1,6 +1,6 @@
 {
   "auto-merge": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2026-12-31T16:41:18Z",
     "total_runs": 65,
     "total_successes": 0,
@@ -8,7 +8,7 @@
     "consecutive_failures": 65,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token",
-    "last_dispatch": "2026-12-31T16:40:53Z"
+    "last_dispatch": "2027-01-01T18:12:55Z"
   },
   "auto-workflow": {
     "last_status": "failed",
@@ -43,7 +43,7 @@
     "last_dispatch": "2026-12-28T11:10:47Z"
   },
   "spawn-instance": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2027-01-01T10:14:51Z",
     "total_runs": 163,
     "total_successes": 0,
@@ -51,11 +51,11 @@
     "consecutive_failures": 163,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token",
-    "last_dispatch": "2027-01-01T10:14:21Z"
+    "last_dispatch": "2027-01-01T18:12:55Z"
   },
   "fleet-control": {
-    "last_dispatch": "2027-01-01T10:14:21Z",
-    "last_status": "failed",
+    "last_dispatch": "2027-01-01T18:12:55Z",
+    "last_status": "dispatched",
     "last_failed": "2027-01-01T10:14:42Z",
     "total_runs": 105,
     "total_successes": 0,
@@ -65,8 +65,8 @@
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token"
   },
   "narrative-convergence": {
-    "last_dispatch": "2026-12-31T16:40:53Z",
-    "last_status": "failed",
+    "last_dispatch": "2027-01-01T18:12:55Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-31T16:41:23Z",
     "total_runs": 63,
     "total_successes": 0,
