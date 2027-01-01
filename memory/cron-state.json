@@ -43,7 +43,7 @@
     "last_dispatch": "2026-12-28T11:10:47Z"
   },
   "spawn-instance": {
-    "last_status": "failed",
+    "last_status": "dispatched",
     "last_failed": "2027-01-01T02:43:26Z",
     "total_runs": 162,
     "total_successes": 0,
@@ -51,11 +51,11 @@
     "consecutive_failures": 162,
     "success_rate": 0,
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token",
-    "last_dispatch": "2027-01-01T02:42:49Z"
+    "last_dispatch": "2027-01-01T10:14:21Z"
   },
   "fleet-control": {
-    "last_dispatch": "2026-12-31T16:40:53Z",
-    "last_status": "failed",
+    "last_dispatch": "2027-01-01T10:14:21Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-31T16:41:18Z",
     "total_runs": 104,
     "total_successes": 0,
@@ -76,8 +76,8 @@
     "last_error": "claude: Failed to authenticate. API Error: 401 Invalid bearer token"
   },
   "heartbeat": {
-    "last_dispatch": "2026-12-31T08:33:22Z",
-    "last_status": "failed",
+    "last_dispatch": "2027-01-01T10:14:21Z",
+    "last_status": "dispatched",
     "last_failed": "2026-12-31T08:33:43Z",
     "total_runs": 63,
     "total_successes": 0,
